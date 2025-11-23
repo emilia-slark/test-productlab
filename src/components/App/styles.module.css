@@ -1,8 +1,6 @@
 .webapp {
-  display: grid;
-  place-items: center;
-  width: max(300px, fit-content);
   background-color: #fff;
   border-radius: 15px;
   padding: 20px;
+  margin: 0 20px;
 }

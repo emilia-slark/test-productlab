@@ -218,16 +218,10 @@ export const OrderForm = ({ token }: OrderFormProps) => {
         <DebouneQuerySelect token={token} />
       </Form.Item>
       <nav>
-        <div
-          style={{
-            display: "flex",
-            justifyContent: "space-between",
-            alignItems: "center",
-          }}
-        >
+        <div className={styles.navWrapper}>
           <span>Количество товаров: {values?.goods?.length ?? 0}</span>
 
-          <div style={{ display: "flex", gap: "20px" }}>
+          <div className={styles.buttonsWrapper}>
             <Button
               disabled={!submittable}
               onClick={() => {

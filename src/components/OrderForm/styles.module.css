@@ -1,11 +1,34 @@
 .orderForm {
-  width: 100%;
   display: flex;
   flex-direction: column;
-  width: 100%;
+
 
   & h2 {
     margin-bottom: 24px;
     text-align: left;
+  }
+}
+
+.navWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.buttonsWrapper {
+  display: flex;
+  gap: 20px;
+}
+
+@media (max-width: 540px) {
+  .navWrapper {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .buttonsWrapper {
+    flex-direction: column;
+
   }
 }
