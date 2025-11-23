@@ -1,0 +1,11 @@
+.orderForm {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+
+  & h2 {
+    margin-bottom: 24px;
+    text-align: left;
+  }
+}
